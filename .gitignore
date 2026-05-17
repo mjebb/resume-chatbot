@@ -1,0 +1,18 @@
+# API keys and secrets
+.env
+
+# Virtual environment
+venv/
+
+# Vector database — auto-generated on startup
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
