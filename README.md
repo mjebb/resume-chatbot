@@ -17,8 +17,6 @@ Built as a portfolio project to demonstrate AI Engineering skills.
 5. Relevant chunks + question are sent to LLM
 6. LLM generates an accurate answer based on the resume
 
-![RAG Pipeline](https://i.imgur.com/placeholder.png)
-
 ---
 
 ## 🛠️ Tech Stack
