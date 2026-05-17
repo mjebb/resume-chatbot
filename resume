@@ -1,0 +1,50 @@
+NAME: Max Mustermann
+LOCATION: Berlin, Germany
+EMAIL: max.mustermann@email.com
+LINKEDIN: linkedin.com/in/maxmustermann
+GITHUB: github.com/maxmustermann
+
+SUMMARY:
+Software developer with 3 years of experience in backend development.
+Recently focused on AI Engineering — building RAG systems and LLM-powered applications.
+Looking for AI Engineer position in Germany.
+
+EXPERIENCE:
+
+Backend Developer — TechStartup GmbH, Berlin (2022-2025)
+- Built REST APIs using Python and FastAPI serving 50,000 daily users
+- Integrated OpenAI API to build internal document search tool
+- Reduced API response time by 40% through Redis caching
+- Worked with PostgreSQL and Docker in production environment
+
+Junior Developer — WebAgency München (2021-2022)
+- Developed web applications using Python and JavaScript
+- Maintained existing codebase and fixed bugs
+- Collaborated with team of 5 developers using Git
+
+EDUCATION:
+Bachelor of Computer Science — TU Berlin (2018-2021)
+- Thesis: Machine Learning approaches for text classification
+- GPA: 2.1 (German scale)
+
+SKILLS:
+Programming: Python, JavaScript, SQL
+AI/ML: LangChain, HuggingFace, RAG systems, Prompt Engineering
+Databases: PostgreSQL, Redis, ChromaDB
+Tools: Docker, Git, FastAPI, Linux
+Languages: German (native), English (C1), Russian (B2)
+
+PROJECTS:
+1. Document Q&A Bot (2024)
+   - Built RAG chatbot for law firm using LangChain and ChromaDB
+   - Processed 500+ PDF documents, reduced research time by 60%
+   - Deployed on AWS using Docker
+
+2. Sentiment Analysis API (2024)
+   - Built REST API for real-time sentiment analysis using HuggingFace
+   - Handles 1000+ requests per day
+   - Tech stack: FastAPI, HuggingFace Transformers, Docker
+
+CERTIFICATIONS:
+- DeepLearning.AI: LangChain for LLM Application Development (2024)
+- AWS Cloud Practitioner (2023)
